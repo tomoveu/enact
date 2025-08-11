@@ -1,5 +1,6 @@
-
 # Painless TPM updates
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Ftomoveu%2Fenact.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Ftomoveu%2Fenact?ref=badge_shield)
+
 
 [DesignFirst](https://designfirst.ee) offers the world's first TPM update service - EnactTrust.
 
@@ -157,3 +158,7 @@ The `embedded` version of EnactTrust uses no external dependencies.
 Send us an [email](mailto:info@enacttrust.com "contact us over email") with your questions and we will respond. Alternatively, you could also use [TPM.dev](https://www.tpm.dev "TPM.dev community forum") forum. 
 
 DesignFirst OU, Copyright 2025
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Ftomoveu%2Fenact.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Ftomoveu%2Fenact?ref=badge_large)
